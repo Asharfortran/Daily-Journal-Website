@@ -1,0 +1,192 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body background color (beige soft) */
+body {
+  background-color: #f6efe8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4a3221;
+}
+
+/* Container card styling */
+.container {
+  width: 100%;
+  max-width: 850px;
+  background: linear-gradient(135deg, rgba(247, 244, 240, 0.95), rgba(253, 246, 243, 0.95));
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(221, 183, 177, 0.15);
+  padding: 40px 30px;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #9f736c;
+  letter-spacing: 1.5px;
+  margin-bottom: 30px;
+}
+
+/* Entries container */
+#journalEntries {
+  margin-top: 30px;
+}
+
+/* Journal entry card */
+.journal-entry {
+  background: #fef6f5;
+  border-left: 6px solid #ddb7b1;
+  border-radius: 15px;
+  padding: 24px 28px 18px 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 14px rgba(221, 183, 177, 0.2);
+  animation: fadeIn 0.5s ease;
+  transition: all 0.3s ease;
+  color: #6e473d;
+}
+
+/* Hover effect */
+.journal-entry:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 20px rgba(221, 183, 177, 0.3);
+}
+
+/* Title */
+.journal-entry h3 {
+  font-size: 1.15rem;
+  color: #ddb7b1;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* Paragraph */
+.journal-entry p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #704f45;
+  margin-bottom: 7px;
+}
+
+/* Strong */
+.journal-entry strong {
+  color: #bf8278;
+}
+
+/* Tags */
+.tags span {
+  display: inline-block;
+  background-color: #f2dedb;
+  color: #9f736c;
+  border-radius: 20px;
+  padding: 4px 12px;
+  margin: 3px 6px 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Edit/Delete buttons */
+button.edit, button.delete {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 6px 20px;
+  margin-right: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(221, 183, 177, 0.3);
+  cursor: pointer;
+  transition: background 0.2s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  letter-spacing: 0.7px;
+}
+
+/* Edit button (soft yellow-beige) */
+button.edit {
+  background: linear-gradient(135deg, #f7dfb6, #efc880);
+  color: #795533;
+}
+button.edit:hover {
+  background: linear-gradient(135deg, #fae5bf, #dcb45d);
+  color: #5f431d;
+  transform: translateY(-2px);
+}
+
+/* Delete button (soft blush pink) */
+button.delete {
+  background: linear-gradient(135deg, #f7b8b8, #ee8181);
+  color: #6e2f2f;
+  margin-right: 0;
+}
+button.delete:hover {
+  background: linear-gradient(135deg, #ec6868, #d72020);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    padding: 25px 20px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  button {
+    font-size: 1rem;
+  }
+  .journal-entry {
+    padding: 15px 10px 14px 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    border-radius: 16px;
+    padding: 10px 3vw;
+    margin: 18px auto;
+  }
+  button {
+    padding: 6px 12px;
+  }
+  .journal-entry {
+    padding: 12px 8px 12px 8px;
+  }
+}
+
+.cta-button, .journal-list-back-btn {
+  margin-top: 18px;
+  width: fit-content;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 12px 38px;
+  background: linear-gradient(135deg, #a7cdbd, #81b39a);
+  border: none;
+  border-radius: 28px;
+  color: #fafaf7;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.15s ease;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 14px rgba(167, 205, 189, 0.4);
+}
+
+.cta-button:hover, .journal-list-back-btn:hover {
+  background: linear-gradient(135deg, #81b39a, #a7cdbd);
+  transform: translateY(-2px);
+}

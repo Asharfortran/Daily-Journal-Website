@@ -1,0 +1,340 @@
+/* ===== Reset and Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Georgia", serif;
+}
+
+/* ===== Body Background ===== */
+body {
+  background-color: #f6efe8; /* soft beige */
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4a3221; /* deep warm brown */
+}
+
+/* ===== Core Shared Card (for both) ===== */
+.landing-container, .journal-entry-container {
+  border-radius: 32px;
+  border: 3px solid #ddb7b1; /* baby pink border */
+  box-shadow: 0 10px 38px rgba(221, 183, 177, 0.33);
+  margin: auto;
+  text-align: center;
+  transition: box-shadow 0.28s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #fdf5f4 70%, #f8e9e4 100%); /* soft pink-beige */
+}
+
+/* ====== Landing Page Box ====== */
+.landing-container {
+  max-width: 900px;
+  width: 96vw;
+  color: #9f736c;
+  padding: 90px 48px 60px 48px;
+}
+
+.landing-container h1 {
+  font-size: 3.3rem;
+  color: #9f736c;
+  font-family: "Georgia", serif;
+  font-weight: bold;
+  margin-bottom: 26px;
+  letter-spacing: 2.1px;
+}
+
+.landing-container p {
+  font-size: 1.3rem;
+  color: #bc9a94;
+  font-style: italic;
+  margin-bottom: 48px;
+  line-height: 1.67;
+}
+
+/* ===== Buttons ===== */
+.button-group {
+  display: flex;
+  gap: 34px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+.cta-button {
+  background: linear-gradient(135deg, #ddb7b1, #d48a7e);
+  color: #fff2f1;
+  border: none;
+  font-size: 1.34rem;
+  padding: 19px 62px;
+  border-radius: 34px;
+  box-shadow: 0 4px 18px rgba(221, 183, 177, 0.23);
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1.3px;
+  margin-top: 12px;
+}
+.cta-button:hover {
+  background: linear-gradient(135deg, #d48a7e, #ddb7b1);
+  box-shadow: 0 8px 34px rgba(221, 183, 177, 0.41);
+  transform: translateY(-3px);
+}
+
+/* ====== Journal Entry Page ====== */
+.journal-entry-container {
+  max-width: 850px;
+  width: 95vw;
+  min-width: 350px;
+  background: linear-gradient(135deg, #f7e9e6 65%, #fde9e7 100%);
+  color: #6e473d;
+  padding: 36px 36px 30px 36px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  border-radius: 32px;
+  border: 3px solid #ddb7b1;
+  box-shadow: 0 10px 38px rgba(221, 183, 177, 0.33);
+  margin: 40px auto;
+  overflow: visible;
+}
+
+form {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input[type="date"],
+input[type="text"],
+select,
+textarea {
+  padding: 15px 16px;
+  border: 2px solid #ddb7b1;
+  border-radius: 17px;
+  background: #fef6f5;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  display: block;
+  max-width: 100%;
+  color: #6e473d;
+}
+
+/* Focus effect */
+input[type="date"]:focus,
+input[type="text"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #d48a7e;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 64px;
+  max-height: 160px;
+}
+
+label {
+  font-weight: bold;
+  color: #a27569;
+  font-size: 1.18rem;
+  margin-bottom: 6px;
+  margin-left: 3px;
+}
+
+.next-button {
+  background: linear-gradient(135deg, #ddb7b1, #d48a7e);
+  color: #fff2f1;
+  border: none;
+  font-size: 1.18rem;
+  padding: 16px 0;
+  border-radius: 34px;
+  box-shadow: 0 4px 18px rgba(221, 183, 177, 0.23);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.23s ease, box-shadow 0.18s ease, transform 0.13s ease;
+  letter-spacing: 1.13px;
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.next-button:hover {
+  background: linear-gradient(135deg, #d48a7e, #ddb7b1);
+  box-shadow: 0 8px 34px rgba(221, 183, 177, 0.28);
+  transform: translateY(-2px) scale(1.01);
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+  .journal-entry-container, .landing-container {
+    max-width: 98vw;
+    padding: 22px 8px;
+  }
+  form {
+    max-width: 98vw;
+    gap: 14px;
+  }
+  label {
+    font-size: 1.09rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .journal-entry-container, .landing-container {
+    border-radius: 16px;
+    padding: 10px 3vw;
+    margin: 18px auto;
+  }
+  form {
+    gap: 8px;
+    max-width: 99vw;
+  }
+  input,
+  select,
+  textarea {
+    font-size: 0.97rem;
+    padding: 11px 8px;
+  }
+}
+
+/* Entry step container */
+.entry-step {
+  max-width: 850px;
+  width: 95vw;
+  min-width: 340px;
+  background: linear-gradient(135deg, #f7e9e6 65%, #fde9e8 100%);
+  color: #6e473d;
+  padding: 38px 36px 28px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 32px;
+  border: 3px solid #ddb7b1;
+  box-shadow: 0 10px 38px rgba(221, 183, 177, 0.33);
+  margin: 40px auto;
+}
+
+.entry-step form {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.entry-step label {
+  font-weight: bold;
+  color: #a27569;
+  font-size: 1.18rem;
+  margin-bottom: 6px;
+}
+
+.entry-step textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 18px 14px;
+  border: 2px solid #ddb7b1;
+  border-radius: 17px;
+  background: #fef6f5;
+  font-size: 1.13rem;
+  min-height: 110px;
+  max-height: 250px;
+  margin-bottom: 8px;
+  resize: vertical;
+  color: #6e473d;
+}
+
+.save-button {
+  background: linear-gradient(135deg, #ddb7b1, #d48a7e);
+  color: #fff2f1;
+  font-size: 1.23rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 38px;
+  padding: 18px 0;
+  width: 100%;
+  margin-top: 7px;
+  box-shadow: 0 4px 18px rgba(221, 183, 177, 0.18);
+  cursor: pointer;
+  letter-spacing: 1.13px;
+  transition: background 0.23s ease, transform 0.13s ease;
+}
+.save-button:hover {
+  background: linear-gradient(135deg, #d48a7e, #ddb7b1);
+  transform: translateY(-2px);
+}
+
+.back-button {
+  background: linear-gradient(135deg, #f2e8e5, #dec7bf);
+  color: #6e473d;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: 2px solid #ddb7b1;
+  border-radius: 38px;
+  padding: 13px 0;
+  width: 100%;
+  margin-top: 3px;
+  box-shadow: 0 2px 10px rgba(221, 183, 177, 0.11);
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.20s ease, color 0.14s ease;
+}
+.back-button:hover {
+  background: linear-gradient(135deg, #dec7bf, #f2e8e5);
+  color: #604a32;
+}
+
+/* Edit and Delete Buttons */
+button.edit, button.delete {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 6px 20px;
+  margin-right: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(221, 183, 177, 0.3);
+  cursor: pointer;
+  transition: background 0.2s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  letter-spacing: 0.7px;
+}
+
+/* Warm yellow edit button */
+button.edit {
+  background: linear-gradient(135deg, #f8e6c9, #f2d796);
+  color: #6e5d34;
+}
+
+button.edit:hover {
+  background: linear-gradient(135deg, #faedbb, #e6ce7c);
+  color: #483c21;
+  transform: translateY(-2px);
+}
+
+/* Warm blushing pink delete button */
+button.delete {
+  background: linear-gradient(135deg, #f5bebe, #ee8181);
+  color: #6e2f2f;
+  margin-right: 0;
+}
+
+button.delete:hover {
+  background: linear-gradient(135deg, #ec6868, #d72020);
+  color: #fff;
+  transform: translateY(-2px);
+}
